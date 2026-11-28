@@ -2,7 +2,7 @@
 
 Interactive web client built with **Angular 19**, **Server-Side Rendering (SSR)**, and **Tailwind CSS v4** to construct, edit, and validate square DNA matrices ($N \times N$) and test mutant sequence detection against a Spring Boot REST API.
 
-- **Live Application:** [https://mutantes-front.vercel.app](https://mutantes-front.vercel.app) *(update with your Vercel URL)*
+- **Live Application:** [https://mutantes-front.vercel.app](https://mutantes-front.vercel.app)
 - **Backend Repository:** [Parcial-BackEnd-API-Mutantes](https://github.com/FMSane/Parcial-BackEnd-API-Mutantes---Fernanda-Mu-oz---3k9)
 - **Live Backend API:** `https://parcial-backend-api-mutantes-fernanda.onrender.com`
 
