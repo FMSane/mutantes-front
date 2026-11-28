@@ -1,59 +1,42 @@
-# MutantesFront
+# Mutant Detector — DNA Matrix Visualizer & Scanner (Frontend)
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.2.9.
+Interactive web client built with **Angular 19**, **Server-Side Rendering (SSR)**, and **Tailwind CSS v4** to construct, edit, and validate square DNA matrices ($N \times N$) and test mutant sequence detection against a Spring Boot REST API.
 
-## Development server
+- **Live Application:** [https://mutantes-front.vercel.app](https://mutantes-front.vercel.app) *(update with your Vercel URL)*
+- **Backend Repository:** [Parcial-BackEnd-API-Mutantes](https://github.com/FMSane/Parcial-BackEnd-API-Mutantes---Fernanda-Mu-oz---3k9)
+- **Live Backend API:** `https://parcial-backend-api-mutantes-fernanda.onrender.com`
 
-To start a local development server, run:
+## Features
 
-```bash
-ng serve
-```
+- **Interactive Grid Painter:** Click-and-drag matrix editor supporting nitrogenous bases (`A`, `C`, `G`, `T`) with dynamic row and column resizing.
+- **Bidirectional JSON & Plain-Text Sync:** Paste raw JSON payloads (`{"dna": [...]}`) or line-separated strings and see the visual grid update automatically in real time (and vice versa).
+- **Live API Integration & Simulation Mode:** Connects to the deployed Spring Boot backend (`POST /mutant` and `GET /stats`), handling HTTP `200 OK` (mutant) and `403 Forbidden` (non-mutant / invalid format) responses, plus a built-in client-side simulation mode.
+- **Real-Time Statistics Header:** Displays total human samples, mutant samples, and mutant-to-human ratio with manual refresh support.
+- **Automatic Language Detection (`EN` / `ES`):** Detects browser/OS language preferences on initial load (SSR + client hydration) and includes a manual language switcher persisted via cookies.
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+## Tech Stack
 
-## Code scaffolding
+- **Framework:** Angular 19 (Standalone Components, Signals, SSR)
+- **Styling:** Tailwind CSS v4
+- **Language:** TypeScript
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## Getting Started
 
-```bash
-ng generate component component-name
-```
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/FMSane/mutantes-front.git](https://github.com/FMSane/mutantes-front.git)
+   cd mutantes-front
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+2. **Install dependencies::**
+   ```bash
+   npm install
 
-```bash
-ng generate --help
-```
+3. **Run the development server:**
+   ```bash
+   npm start
 
-## Building
+   Navigate to http://localhost:4200/ in your browser.
 
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+4. **Build for production:**
+   ```bash
+   npm run build
