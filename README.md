@@ -34,6 +34,7 @@ Interactive web client built with **Angular 19**, **Server-Side Rendering (SSR)*
 3. **Run the development server:**
    ```bash
    npm start
+   ```
 
    Navigate to http://localhost:4200/ in your browser.
 
